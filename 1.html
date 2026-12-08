@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="1.style.css">
+</head>
+<body>
+    <input type="checkbox" id="menu-toggle">
+    <aside>
+        <h2>My Admin</h2>
+        <nav>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Users</a></li>
+                <li><a href="#">Orders</a></li>
+                <li><a href="#">Reports</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <header>
+        <label for="menu-toggle">☰</label>
+        <h1>Admin Dashboard</h1>
+        <div class="user-name">
+            <p>Bandi Parsharam</p>
+        </div>
+    </header>
+    <main>
+        <section class="stats">
+            <article>
+                <p>Total Users</p>
+                <h3>1,234</h3>
+            </article>
+            <article>
+                <p>Revenue</p>
+                <h3>$12,345</h3>
+            </article>
+            <article>
+                <p>Orders</p>
+                <h3>50</h3>
+            </article>
+            <article>
+                <p>Growth</p>
+                <h3>15%</h3>
+            </article>
+        </section>
+         <section class="orders">
+            <h2>Recent Orders</h2>
+            <div> 
+                <table>
+                    <thead>
+                        <tr> 
+                            <th>Order ID</th>
+                            <th>Customer Name</th>
+                            <th>Product</th>
+                            <th>Quantity</th>
+                            <th>Status</th>
+                            </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>001</td>
+                            <td>suraj</td>
+                            <td>Laptop</td>
+                            <td>1</td>
+                            <td>Shipped</td>
+                        </tr>
+                        <tr>
+                           <td>002</td>
+                            <td>Lucky</td>
+                            <td>Mouse</td>
+                            <td>2</td>
+                            <td>transit</td>
+                        </tr>
+                        <tr>
+                           <td>003</td>
+                           <td>Shanshak</td>
+                           <td>Keyboard</td>
+                           <td>3</td>
+                            <td>Processing</td>
+                        </tr>
+                        <tr>
+                            <td>004</td>
+                            <td>uthej</td>
+                            <td>Monitor</td>
+                            <td>4</td>
+                            <td>Delivered</td>
+                        </tr>
+                        <tr>
+                            <td>005</td>
+                            <td>Suresh</td>
+                            <td>Tablet</td>
+                            <td>5</td>
+                            <td>Completed</td>
+                         </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
